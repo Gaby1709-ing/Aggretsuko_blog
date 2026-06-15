@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aggretsuko Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="aggretsuko.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+
+    <header class="main-header">
+        
+        <div class="header-top">
+            <div class="header-img-container">
+                <img src="img/icon.png" alt="Logo de Aggretsuko Blog" width="150" height="80" class="header-icon">
+                <div class="brand-text">
+                    <h1>Aggretsuko Blog</h1>
+                    <p>El blog del fans de la serie</p>
+                </div>
+            </div>
+            
+            <div class="profile-container" id="btnPerfil" style="cursor: pointer;">
+                <div class="profile-icon">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                </div>
+                <span>Mi Perfil</span>
+            </div>
+        </div>
+
+        <nav class="navbar" aria-label="Menú principal">
+            <ul>
+                <li>
+                    <a href="index.html" class="nav-item active">
+                        <i class="fa-solid fa-house" aria-hidden="true"></i> Inicio
+                    </a>
+                </li>
+                <li>
+                    <a href="Episodios.html" class="nav-item">
+                        <i class="fa-solid fa-film" aria-hidden="true"></i> Episodios
+                    </a>
+                </li>
+                <li>
+                    <a href="Musica.html" class="nav-item">
+                        <i class="fa-solid fa-music" aria-hidden="true"></i> Música
+                    </a>
+                </li>
+                <li>
+                    <a href="sobre_aggretsuko.html" class="nav-item">
+                        <i class="fa-regular fa-user" aria-hidden="true"></i> Sobre Retsuko
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="img-section">
+        <div class="carrusel-contenedor">
+            
+            <div class="carrusel-diapositivas">
+                <div class="carrusel-item activo">
+                    <img src="img/banner.jpeg" alt="Banner Aggretsuko 1">
+                </div>
+                <div class="carrusel-item">
+                    <img src="img/banner2.jpeg" alt="Banner Aggretsuko 2">
+                </div>
+                <div class="carrusel-item">
+                    <img src="img/banner3.jpeg" alt="Banner Aggretsuko 3">
+                </div>
+            </div>
+
+            <button class="carrusel-boton anterior" onclick="cambiarDiapositiva(-1)">&#10094;</button>
+            <button class="carrusel-boton siguiente" onclick="cambiarDiapositiva(1)">&#10095;</button>
+            
+        </div>
+    </section>
+
+    <main class="main-container">
+        
+        <section class="seccion-noticias">
+            <h2 class="titulo-seccion-bloques">Últimas Noticias</h2>
+            
+            <div class="grid-tres-bloques">
+                
+                <article class="tarjeta-noticia">
+                    <div class="imagen-noticia-box">
+                        <img src="img/new_temporada.jpg" alt="Nueva temporada">
+                    </div>
+                    <div class="info-noticia-box">
+                        <div class="meta-noticia">
+                            <span class="badge-noticia noticias">Noticias</span>
+                            <span class="fecha-noticia"><i class="fa-regular fa-calendar"></i> 15 Mayo 2026</span>
+                        </div>
+
+                        <h3>Se confirma una 6 temporada de la serie </h3>
+                        <p>Netflix ha confirmado oficialmente una nueva temporada de Aggretsuko que llegará en el otoño de 2026.</p>
+                    </div>
+                    <div class="leer-mas">
+                        <a href="noticia1.html" class="btn-more">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-noticia">
+                    <div class="imagen-noticia-box">
+                        <img src="img/portada_especial.jpg" alt="Retsuko episodio especial">
+                    </div>
+                    <div class="info-noticia-box">
+                        <div class="meta-noticia">
+                            <span class="badge-noticia episodios">Episodios</span>
+                            <span class="fecha-noticia"><i class="fa-regular fa-calendar"></i> 12 Mayo 2026</span>
+                        </div>
+                        <h3>Retsuko protagoniza nuevo episodio especial</h3>
+                        <p>Un episodio especial centrado en la vida personal de Retsuko fuera de la oficina y su relacion mas cercana con su interes amoroso Haida está en producción.</p>
+                    </div>
+                        <div class="leer-mas">
+                            <a href="noticia2.html" class="btn-more">Leer más</a>
+                        </div>
+                </article>
+
+                <article class="tarjeta-noticia">
+                    <div class="imagen-noticia-box">
+                        <img src="img/OTM_2.jpg" alt="Banda">
+                    </div>
+                    <div class="info-noticia-box">
+                        <div class="meta-noticia">
+                            <span class="badge-noticia musica">Música</span>
+                            <span class="fecha-noticia"><i class="fa-regular fa-calendar"></i> 10 Mayo 2026</span>
+                        </div>
+                        <h3>Banda sonora oficial disponible en Spotify</h3>
+                        <p>Todas las canciones death metal de la serie ya están disponibles en plataformas de streaming.</p>
+                    </div>
+                    <div class="leer-mas">
+                       <a href="noticia3.html" class="btn-more">Leer más</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="seccion-fanarts">
+            <h2 class="titulo-seccion-bloques">Fanarts más destacados de la comunidad</h2>
+            
+            <div class="grid-tres-bloques">
+                
+                <article class="tarjeta-fanart">
+                    <div class="imagen-fanart-box" onclick="abrirModalFanart('img/fanart1.png', 'Retsuko en el Karaoke', 'seti2spaghetti', '3 Marzo 2022', 'Un pequeño sketches de aggretsuko sencillo con sus 2 interes amorosos Tadano Y Haida, sus amigas Washimi Y Gori.', 'https://www.instagram.com/seti2spaghetti?igsh=MTQwMGNoa3ZsYTJlaA==')" style="cursor: pointer;"><img src="img/fanart1.png" alt="Fanart Retsuko Karaoke">
+                        <img src="img/fanart1.png" alt="Fanart Retsuko Karaoke">
+                        <div class="pie-fanart-oscuro">
+                            <span class="autor-fanart">Retsuko y sus amigos</span>
+                            <span class="likes-fanart"><i class="fa-solid fa-heart"></i> 423</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-fanart">
+                    <div class="imagen-fanart-box">
+                        <img src="img/fanart2.jpg" alt="Fanart Boceto">
+                        <div class="pie-fanart-oscuro">
+                            <span class="autor-fanart">OTMGIRLS</span>
+                            <span class="likes-fanart"><i class="fa-solid fa-heart"></i> 312</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-fanart">
+                    <div class="imagen-fanart-box">
+                        <img src="img/fanart3.jpg" alt="Fanart Oficina">
+                        <div class="pie-fanart-oscuro">
+                            <span class="autor-fanart">Haida and Retsuko</span>
+                            <span class="likes-fanart"><i class="fa-solid fa-heart"></i> 518</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="custom-footer">
+  <div class="footer-container">
+    <p class="footer-copyright">&copy; 2026 - GabrielaVillanueva.Todos los derechos reservados. </p>
+
+    <a href="https://www.instagram.com/aggretsuko/" class="footer-logo-container">
+      <img src="img/icon.png" alt="Foto de perfil" class="footer-avatar">
+    </a>
+
+    <ul class="footer-nav">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Episodios.html">Episodios</a></li>
+      <li><a href="Musica.html">Musica</a></li>
+      <li><a href="sobre_aggretsuko.html">Sobre Retsuko</a></li>
+    </ul>
+  </div>
+</footer>
+    <div id="customModalFanart" class="modal-fanart-overlay">
+    <div class="modal-fanart-container">
+        
+        <button class="modal-fanart-close" onclick="cerrarModalFanart()">&times;</button>
+        
+        <div class="modal-fanart-block-left">
+            <img id="modalFanartImg" src="" alt="Fanart Grande">
+        </div>
+        
+        <div class="modal-fanart-block-right">
+            <span id="modalArtistBadge" class="modal-artist-badge">Artista</span>
+            <h2 id="modalFanartTitle">Título del Fanart</h2>
+            
+            <div class="modal-fanart-meta">
+                <p><strong>Artista:</strong> <span id="modalArtistName">Nombre</span></p>
+                <p><strong>Publicado:</strong> <span id="modalFanartDate">Fecha</span></p>
+            </div>
+            
+            <p id="modalFanartDesc" class="modal-fanart-description">
+                Descripción detallada del fanart...
+            </p>
+            
+            <a id="modalArtistLink" href="#" target="_blank" class="modal-btn-social">
+                Visitar Red Social del Artista <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+    <script src="aggretsuko_carrusel.js"></script>
+    <script src="Navegacion.js"></script>
+    <script src="modal.js"></script>
+
+</body>
+</html>

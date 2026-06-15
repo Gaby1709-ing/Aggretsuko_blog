@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aggretsuko Blog - Reproductor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Episodios.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+ 
+    <header class="main-header">
+        <div class="header-top">
+            <div class="header-img-container">
+                <img src="img/icon.png" alt="Logo de Aggretsuko Blog" width="150" height="80" class="header-icon">
+                <div class="brand-text">
+                    <h1>Aggretsuko Blog</h1>
+                    <p>El blog del fans de la serie</p>
+                </div>
+            </div>
+            <div class="profile-container">
+                <div class="profile-icon" id="btnPerfil" style="cursor: pointer;">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                </div>
+                <span>Mi Perfil</span>
+            </div>
+        </div>
+
+        <nav class="navbar" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html" class="nav-item"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="Episodios.html" class="nav-item active"><i class="fa-solid fa-film"></i> Episodios</a></li>
+                <li><a href="musica.html" class="nav-item"><i class="fa-solid fa-music"></i> Música</a></li>
+                <li><a href="sobre_retsuko.html" class="nav-item"><i class="fa-regular fa-user"></i> Sobre Retsuko</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <main class="main-container-reproductor">
+        
+        <a href="Episodios.html" class="btn-volver">
+            <i class="fa-solid fa-arrow-left"></i> Volver a episodios
+        </a>
+
+        <div class="card-reproductor">
+            <div class="reproductor-header-pink">
+                <div class="badges-reproductor">
+                    <span class="badge-rep">Temporada 5</span>
+                    <span class="badge-rep">Episodio 10</span>
+                    <span class="meta-rep"><i class="fa-regular fa-calendar"></i> 1 mayo 2026</span>
+                    <span class="meta-rep"><i class="fa-regular fa-clock"></i> 24 min</span>
+                </div>
+                <h2 class="titulo-video">El Gran Conicerto</h2>
+            </div>
+
+            <div class="video-local">
+                <video controls poster="img/temp5 ep10.png" class="video-reproductor">
+                    <source src="video/temp5 epi10.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="reproductor-footer-info">
+                <h3>Descripción del episodio</h3>
+                <p>Retsuko finalmente tiene la oportunidad de cantar en un gran escenario. Sus nervios y emociones la llevan a una épica sesión de death metal que nadie olvidará.</p>
+                
+                <hr class="separador-rep">
+
+                <div class="acciones-video">
+                    <button class="btn-accion btn-like">
+                        <i class="fa-solid fa-heart"></i> 1245 Me gusta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="custom-footer">
+  <div class="footer-container">
+    <p class="footer-copyright">&copy; 2026 - GabrielaVillanueva.Todos los derechos reservados. </p>
+
+    <a href="https://www.instagram.com/aggretsuko/" class="footer-logo-container">
+      <img src="img/icon.png" alt="Foto de perfil" class="footer-avatar">
+    </a>
+
+    <ul class="footer-nav">
+      <li><a href="index.htmls">Inicio</a></li>
+      <li><a href="Episodios.html">Episodios</a></li>
+      <li><a href="Musica.html">Musica</a></li>
+      <li><a href="sobre_aggretsuko.html">Sobre Retsuko</a></li>
+    </ul>
+  </div>
+</footer>
+
+    <script src="modal.js"></script>
+</body>
+</html>

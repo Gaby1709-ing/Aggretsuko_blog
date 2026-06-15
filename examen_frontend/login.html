@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aggretsuko-Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="contenedor-login">
+        <div class="encabezado-tarjeta">
+            <div class="icono-television"></div>
+            <h1>AGGRETSUKO</h1>
+            <p>¡blog de fans!</p>
+        </div>
+        
+        <div class="cuerpo-tarjeta">
+            <div class="pestanas-navegacion">
+                <button class="boton-pestana activa" id="pestana-iniciar">Iniciar Sesión</button>
+                <button class="boton-pestana" id="pestana-registrar">Registrarse</button>
+            </div>
+
+            <form id="formulario-autenticacion">
+                <div class="grupo-entrada" id="campo-nombre" style="display: none;">
+                    <label for="nombre-usuario">Nombre</label>
+                    <div class="contenedor-input">
+                        <span class="icono-input"></span>
+                        <input type="text" id="nombre-usuario" placeholder="Tu nombre">
+                    </div>
+                </div>
+
+                <div class="grupo-entrada">
+                    <label for="correo-electronico">Correo Electrónico</label>
+                    <div class="contenedor-input">
+                        <span class="icono-input"></span>
+                        <input type="email" id="correo-electronico" placeholder="tu@email.com" required>
+                    </div>
+                </div>
+
+                <div class="grupo-entrada">
+                    <label for="contrasena-usuario">Contraseña</label>
+                    <div class="contenedor-input">
+                        <span class="icono-input"></span>
+                        <input type="password" id="contrasena-usuario" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="boton-enviar" id="boton-accion">Iniciar Sesión</button>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
